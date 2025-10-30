@@ -1,0 +1,8 @@
+ckpt: dummy/path.ckpt
+diffusion_config: diffusion_small_config
+use_features: false
+use_lags: false
+init_skip: false
+sampler: ddpm
+num_synthetic: 10
+strength: [0.1, 0.2, 0.3]
